@@ -1,0 +1,6 @@
+{
+  "name": "Niloy Aviator Analyzer",
+  "description": "Real-time Aviator historical multiplier analytics with FastAPI WebSocket telemetry, data integrity validation, and floating statistics overlay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

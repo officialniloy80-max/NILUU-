@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Niloy Aviator Analyzer</string>
+    <string name="overlay_title">NILOY AVIATOR BOT</string>
+    <string name="disclaimer_non_prediction">Statistical history analyzer only. Future Aviator multipliers are independent random events and cannot be predicted reliably.</string>
+    <string name="privacy_charter_summary">Read-only public telemetry. Never accesses private server data, user credentials, cookies, or hidden APIs.</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_live_reader">Web Reader</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Backend</string>
+    <string name="overlay_channel_name">Live Telemetry Overlay</string>
+    <string name="overlay_channel_desc">Keeps the Niloy Aviator Bot floating statistics HUD active above other apps.</string>
+    <string name="overlay_notif_title">NILOY AVIATOR BOT Active</string>
+    <string name="overlay_notif_text">Displaying live historical telemetry overlay</string>
+</resources>
